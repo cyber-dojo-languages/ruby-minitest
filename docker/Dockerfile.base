@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/ruby:370f6da@sha256:ed2edd8741a9dc3b5c3955ef496f9ff0caaa7dc13f0cd919c73fcd31963c9ce9
+FROM ghcr.io/cyber-dojo-languages/ruby:e113418@sha256:e122bf0c8f4c66d9884e90c278686cfb4e9a938a7de6a3d19289a35f5a87e9ea
 LABEL maintainer=jon@jaggersoft.com
 
 COPY install.sh .
